@@ -1,2 +1,0 @@
-# Bank runs — ownership, not invented procedure
-GM owns bank runs; DM is backup. Company bank procedure is absent. Obtain approved handoff/security procedure via Brody before operational steps; do not invent bank, route, timing, deposit thresholds, dual-control rules, codes or custody steps. Never put secrets or identifiers in this demo. Immediate danger requires protection and appropriate emergency escalation.
