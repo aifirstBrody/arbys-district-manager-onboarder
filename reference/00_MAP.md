@@ -2,6 +2,7 @@
 
 Start with [first day](01_start/01_first-day.md). Later context is optional. Latest owner clarifications supersede older AI drafts.
 
+- [Private pre-arrival handoff](01_start/33_private-handoff.md)
 - [01_start/01_first-day.md](01_start/01_first-day.md)
 - [01_start/04_what-you-own.md](01_start/04_what-you-own.md)
 - [01_start/11_first-90-days.md](01_start/11_first-90-days.md)
