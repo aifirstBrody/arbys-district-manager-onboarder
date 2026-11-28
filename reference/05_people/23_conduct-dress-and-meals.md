@@ -1,0 +1,2 @@
+# Uniforms, manual and logistics
+GM owns routine uniforms and correct HR paperwork delivery to corporate office; DM audits completeness/uniform compliance and may buy uniforms. First-day manual review is at Mapleton. Exact dress standards, meal policy, legal break/pay rules and actual forms are not supplied. Agenda breaks are proposed allowances only; confirm logistics with office/Brody. Clarify day-two accommodations without private medical intake.
