@@ -1,0 +1,2 @@
+# AI-supported service evaluation and privacy
+DM runs AI reports on upsell ability and script evaluations, audits customer-service recordings/language. Use only approved tools, authorized recording access and data; actual permissions, retention and evaluation criteria missing. No unrestricted surveillance or automatic discipline. Verify data and have humans review ratings. Use de-identified summaries in public demos; proprietary manuals, employee/customer recordings and HR files never belong in public entrant. No live access claimed.
